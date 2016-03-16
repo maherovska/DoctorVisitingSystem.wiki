@@ -2,8 +2,8 @@
 ##Idea of the project
 This application will help receptionist to make an appointment with a doctor.
 ##Business requirements
-* 1) certain working hours for each doctor;
-* 2) certain lunch hours for each doctor;
+     1) certain working hours for each doctor;
+     2) certain lunch hours for each doctor;
 * 3) duration of an appointment depends on a doctor (certain for each doctor);
 * 4) get full information about certain doctor;
 * 5) get available appointment hours for for certain doctor for certain date;
