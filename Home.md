@@ -32,4 +32,4 @@ This application will help receptionist to make an appointment with a doctor.
 
 6) report: show the history of visiting doctors by patient name;
 
-7) report: show rating for doctors for certain period of time (by the ammount of patients who had visited doctor)
+7) report: show rating for doctors for certain period of time (by the ammount of patients who had visited doctor);
