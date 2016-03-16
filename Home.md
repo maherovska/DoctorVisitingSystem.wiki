@@ -10,6 +10,7 @@ This application will help receptionist to make an appointment with a doctor.
 * 6) check whether it is possible to make an appointment with a doctor for certain date and time;
 * 7) receptionist makes an appointment for certain patient for certain date and time with certain doctor;
 * 8) get an report of visiting doctors;
+
 ##Application features
 * 1) show full information about certain doctor;
 * 2) show available appointment hours for for certain doctor for certain date;
