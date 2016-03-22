@@ -15,3 +15,4 @@ To use the DoctorVisitingSystem you need to do the following:
  * Login: supersophia, password: sophia123
  * Login: OksanaTheBest, password: oksa52
  * Login: i, password: 1
+7. **To test DoctorVisitingSystem take into account the date of Appointment wich you can find in "insert.sql" script.**
