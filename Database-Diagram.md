@@ -1,0 +1,1 @@
+![](https://github.com/maherovska/DoctorVisitingSystem/blob/master/Diagrams/Database%20Diagram.png)
