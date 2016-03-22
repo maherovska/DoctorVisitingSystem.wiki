@@ -11,6 +11,9 @@ To use the DoctorVisitingSystem you need to do the following:
 `User ID=myDomain\myUsername;Password=myPassword;`”.
 5. Go to the solution and right click on the project “DoctorVisitingSystem.DesktopUI”. Choose “Set as StartUp Project”.
 6. Start the project.  In login and password text boxes type one of the options:
-* Login: supersophia, password: sophia123
-* Login: OksanaTheBest, password: oksa52
-* Login: i, password: 1
+
+ * Login: supersophia, password: sophia123
+
+ * Login: OksanaTheBest, password: oksa52
+
+ * Login: i, password: 1
