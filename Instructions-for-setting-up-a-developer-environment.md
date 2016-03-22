@@ -1,4 +1,5 @@
 To use the DoctorVisitingSystem you need to do the following:
+
 1. Install “**Microsoft SQL Server 2014 Express**” and “**Microsoft Server 2014 Management Studio**”: [https://www.microsoft.com/en-US/download/details.aspx?id=42299](https://www.microsoft.com/en-US/download/details.aspx?id=42299). Open it and connect to server.
 2. Install “**Microsoft Visual Studio 2015**”: [https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
 3. Go to folder “DoctorVisitingSystem.Database”. Open files “create.sql”, “insert.sql” and “procs.sql”. Execute that files (first “create.sql” then “insert.sql” then “procs.sql”) in “**Microsoft Server 2014 Management Studio**” (press F5). 
