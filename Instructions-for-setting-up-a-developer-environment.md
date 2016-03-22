@@ -13,7 +13,5 @@ To use the DoctorVisitingSystem you need to do the following:
 6. Start the project.  In login and password text boxes type one of the options:
 
  * Login: supersophia, password: sophia123
-
  * Login: OksanaTheBest, password: oksa52
-
  * Login: i, password: 1
