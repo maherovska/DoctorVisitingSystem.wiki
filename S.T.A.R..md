@@ -6,6 +6,8 @@
 
 **Result:** As a result my database was created and filled with data.
 
+
+
 2. **Situation:** For my application I needed to have entities and repositories.
 
 **Task:** I had to create classes that correspond to tables and procedures.
